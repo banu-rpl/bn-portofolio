@@ -43,7 +43,7 @@ Football & Sports Information Website.
 
 Website seputar dunia olahraga dan sepak bola yang berisi informasi pemain, klub sepak bola, berita olahraga, hasil pertandingan, dan perkembangan dunia sepak bola.
 
-- **7. Tautan Sosial Media:** GitHub (`https://github.com/JOSH0082`) | Instagram : @banu_zmmr
+- **7. Tautan Sosial Media:** GitHub (`https://github.com/banu-rpl`) | Instagram : @banu_zmmr
 
 ---
 
